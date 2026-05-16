@@ -1,6 +1,6 @@
 venv
 
 callback_plot_examples/
-callback_pop_examples/
+callback_pop_example/
 
 *.png
