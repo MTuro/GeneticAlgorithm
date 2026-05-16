@@ -1,0 +1,4 @@
+numpy
+geneticalgorithm2
+matplotlib
+pandas
