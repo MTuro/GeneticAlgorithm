@@ -24,13 +24,13 @@ varbound = np.array([[-5.12, 5.12]] * 2)
 
 # parametros base (usados quando um parametro nao esta sendo variado)
 BASE = {
-    'max_num_iteration':       50,
-    'population_size':         50,
-    'mutation_probability':    0.01,
-    'elit_ratio':              0.1,
-    'crossover_probability':   0.5,
-    'parents_portion':         0.3,
-    'crossover_type':          'uniform',
+    'max_num_iteration':       50, # numero maximo de geracoes auementado pra facilitar a visualizacao das curvas de convergencia
+    'population_size':         50, 
+    'mutation_probability':    0.01, # ajustado de 0.001 para valor mais comum na literatura
+    'elit_ratio':              0.1,  # valor padrao recomendado pela literatura (10% da populacao)
+    'crossover_probability':   0.5,  # valor padrao recomendado pela literatura (50% de chance de crossover)
+    'parents_portion':         0.3,  # ajustado de 0.8 para evitar conflito com elit_ratio
+    'crossover_type':          'uniform', # alterado de one_point para melhor desempenho em 2D
     'selection_type':          'roulette',
     'mutation_type':           'uniform_by_center',
     'max_iteration_without_improv': None,
